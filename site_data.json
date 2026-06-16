@@ -1,0 +1,22 @@
+{
+    "latest_year": 2025,
+    "first_year": 2014,
+    "kpis": {
+        "highest_latest_region": {
+            "region": "Dytiki Makedonia",
+            "value": "15.3%"
+        },
+        "lowest_latest_region": {
+            "region": "Kriti",
+            "value": "5.1%"
+        },
+        "latest_regional_gap": {
+            "value": "10.2 pp",
+            "year": 2025
+        },
+        "biggest_improvement": {
+            "region": "Thessalia",
+            "value": "-19.3 pp"
+        }
+    }
+}
