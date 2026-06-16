@@ -1,0 +1,157 @@
+geo_code,geo_label,year,unemployment_rate
+EL30,Attiki,2014,27.4
+EL30,Attiki,2015,25.2
+EL30,Attiki,2016,23.0
+EL30,Attiki,2017,21.6
+EL30,Attiki,2018,19.9
+EL30,Attiki,2019,16.9
+EL30,Attiki,2020,14.1
+EL30,Attiki,2021,11.9
+EL30,Attiki,2022,10.0
+EL30,Attiki,2023,9.4
+EL30,Attiki,2024,9.1
+EL30,Attiki,2025,8.1
+EL41,Voreio Aigaio,2014,22.4
+EL41,Voreio Aigaio,2015,18.0
+EL41,Voreio Aigaio,2016,18.3
+EL41,Voreio Aigaio,2017,22.5
+EL41,Voreio Aigaio,2018,22.3
+EL41,Voreio Aigaio,2019,17.7
+EL41,Voreio Aigaio,2020,16.5
+EL41,Voreio Aigaio,2021,13.9
+EL41,Voreio Aigaio,2022,11.5
+EL41,Voreio Aigaio,2023,10.0
+EL41,Voreio Aigaio,2024,7.1
+EL41,Voreio Aigaio,2025,6.4
+EL42,Notio Aigaio,2014,20.1
+EL42,Notio Aigaio,2015,14.9
+EL42,Notio Aigaio,2016,17.5
+EL42,Notio Aigaio,2017,16.0
+EL42,Notio Aigaio,2018,16.9
+EL42,Notio Aigaio,2019,13.7
+EL42,Notio Aigaio,2020,16.7
+EL42,Notio Aigaio,2021,18.8
+EL42,Notio Aigaio,2022,10.7
+EL42,Notio Aigaio,2023,7.1
+EL42,Notio Aigaio,2024,9.9
+EL42,Notio Aigaio,2025,7.3
+EL43,Kriti,2014,24.0
+EL43,Kriti,2015,24.3
+EL43,Kriti,2016,22.6
+EL43,Kriti,2017,17.7
+EL43,Kriti,2018,13.4
+EL43,Kriti,2019,11.7
+EL43,Kriti,2020,17.3
+EL43,Kriti,2021,16.3
+EL43,Kriti,2022,12.1
+EL43,Kriti,2023,10.8
+EL43,Kriti,2024,8.6
+EL43,Kriti,2025,5.1
+EL51,"Anatoliki Makedonia, Thraki",2014,24.3
+EL51,"Anatoliki Makedonia, Thraki",2015,23.4
+EL51,"Anatoliki Makedonia, Thraki",2016,22.8
+EL51,"Anatoliki Makedonia, Thraki",2017,19.5
+EL51,"Anatoliki Makedonia, Thraki",2018,16.0
+EL51,"Anatoliki Makedonia, Thraki",2019,16.2
+EL51,"Anatoliki Makedonia, Thraki",2020,17.2
+EL51,"Anatoliki Makedonia, Thraki",2021,18.5
+EL51,"Anatoliki Makedonia, Thraki",2022,14.7
+EL51,"Anatoliki Makedonia, Thraki",2023,12.1
+EL51,"Anatoliki Makedonia, Thraki",2024,11.6
+EL51,"Anatoliki Makedonia, Thraki",2025,10.6
+EL52,Kentriki Makedonia,2014,28.7
+EL52,Kentriki Makedonia,2015,26.0
+EL52,Kentriki Makedonia,2016,24.5
+EL52,Kentriki Makedonia,2017,22.9
+EL52,Kentriki Makedonia,2018,20.7
+EL52,Kentriki Makedonia,2019,19.6
+EL52,Kentriki Makedonia,2020,18.4
+EL52,Kentriki Makedonia,2021,16.1
+EL52,Kentriki Makedonia,2022,14.7
+EL52,Kentriki Makedonia,2023,14.1
+EL52,Kentriki Makedonia,2024,12.8
+EL52,Kentriki Makedonia,2025,11.7
+EL53,Dytiki Makedonia,2014,27.6
+EL53,Dytiki Makedonia,2015,30.8
+EL53,Dytiki Makedonia,2016,31.3
+EL53,Dytiki Makedonia,2017,29.1
+EL53,Dytiki Makedonia,2018,27.0
+EL53,Dytiki Makedonia,2019,24.6
+EL53,Dytiki Makedonia,2020,19.7
+EL53,Dytiki Makedonia,2021,19.8
+EL53,Dytiki Makedonia,2022,17.7
+EL53,Dytiki Makedonia,2023,16.7
+EL53,Dytiki Makedonia,2024,12.5
+EL53,Dytiki Makedonia,2025,15.3
+EL54,Ipeiros,2014,26.8
+EL54,Ipeiros,2015,24.6
+EL54,Ipeiros,2016,24.4
+EL54,Ipeiros,2017,24.8
+EL54,Ipeiros,2018,20.1
+EL54,Ipeiros,2019,16.4
+EL54,Ipeiros,2020,17.9
+EL54,Ipeiros,2021,15.1
+EL54,Ipeiros,2022,13.3
+EL54,Ipeiros,2023,13.8
+EL54,Ipeiros,2024,10.7
+EL54,Ipeiros,2025,9.9
+EL61,Thessalia,2014,25.6
+EL61,Thessalia,2015,27.1
+EL61,Thessalia,2016,25.5
+EL61,Thessalia,2017,20.7
+EL61,Thessalia,2018,18.4
+EL61,Thessalia,2019,18.7
+EL61,Thessalia,2020,16.9
+EL61,Thessalia,2021,16.7
+EL61,Thessalia,2022,16.4
+EL61,Thessalia,2023,12.9
+EL61,Thessalia,2024,10.0
+EL61,Thessalia,2025,6.3
+EL62,Ionia Nisia,2014,21.4
+EL62,Ionia Nisia,2015,19.0
+EL62,Ionia Nisia,2016,16.0
+EL62,Ionia Nisia,2017,19.7
+EL62,Ionia Nisia,2018,16.0
+EL62,Ionia Nisia,2019,12.4
+EL62,Ionia Nisia,2020,16.0
+EL62,Ionia Nisia,2021,13.2
+EL62,Ionia Nisia,2022,12.9
+EL62,Ionia Nisia,2023,14.7
+EL62,Ionia Nisia,2024,16.2
+EL62,Ionia Nisia,2025,9.0
+EL63,Dytiki Elláda,2014,28.7
+EL63,Dytiki Elláda,2015,28.5
+EL63,Dytiki Elláda,2016,29.8
+EL63,Dytiki Elláda,2017,26.3
+EL63,Dytiki Elláda,2018,24.1
+EL63,Dytiki Elláda,2019,24.1
+EL63,Dytiki Elláda,2020,21.6
+EL63,Dytiki Elláda,2021,17.5
+EL63,Dytiki Elláda,2022,12.6
+EL63,Dytiki Elláda,2023,9.8
+EL63,Dytiki Elláda,2024,10.1
+EL63,Dytiki Elláda,2025,9.7
+EL64,Sterea Elláda,2014,26.9
+EL64,Sterea Elláda,2015,26.0
+EL64,Sterea Elláda,2016,25.0
+EL64,Sterea Elláda,2017,20.9
+EL64,Sterea Elláda,2018,18.9
+EL64,Sterea Elláda,2019,17.2
+EL64,Sterea Elláda,2020,19.3
+EL64,Sterea Elláda,2021,17.2
+EL64,Sterea Elláda,2022,13.8
+EL64,Sterea Elláda,2023,9.9
+EL64,Sterea Elláda,2024,8.6
+EL64,Sterea Elláda,2025,8.5
+EL65,Peloponnisos,2014,23.4
+EL65,Peloponnisos,2015,22.3
+EL65,Peloponnisos,2016,19.2
+EL65,Peloponnisos,2017,16.8
+EL65,Peloponnisos,2018,14.4
+EL65,Peloponnisos,2019,12.0
+EL65,Peloponnisos,2020,11.4
+EL65,Peloponnisos,2021,12.7
+EL65,Peloponnisos,2022,12.6
+EL65,Peloponnisos,2023,9.6
+EL65,Peloponnisos,2024,7.6
+EL65,Peloponnisos,2025,8.3

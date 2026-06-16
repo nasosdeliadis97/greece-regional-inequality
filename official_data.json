@@ -1,0 +1,133 @@
+{
+    "overview": {
+        "first_year": 2014,
+        "latest_year": 2025,
+        "regions_count": 13,
+        "observations": 156,
+        "highest_latest_region": "Dytiki Makedonia",
+        "highest_latest_rate": "15.3%",
+        "lowest_latest_region": "Kriti",
+        "lowest_latest_rate": "5.1%",
+        "latest_gap": "+10.2 pp",
+        "widest_gap": "+15.9 pp",
+        "widest_gap_year": 2015,
+        "biggest_improvement_region": "Thessalia",
+        "biggest_improvement_change": "-19.3 pp"
+    },
+    "summary": {
+        "main": "The dataset covers 13 Greek NUTS 2 regions from 2014 to 2025, allowing a regional view of unemployment rather than relying only on national averages.",
+        "latest_gap": "In 2025, the regional unemployment gap was +10.2 pp, with Dytiki Makedonia recording the highest rate and Kriti the lowest.",
+        "widest_gap": "The widest regional gap in the period occurred in 2015, when the difference between the highest and lowest regional unemployment rates reached +15.9 pp.",
+        "change": "The largest unemployment decrease was recorded in Thessalia, with a change of -19.3 pp between 2014 and 2025."
+    },
+    "rankings": {
+        "highest_latest": [
+            {
+                "region": "Dytiki Makedonia",
+                "rate": "15.3%"
+            },
+            {
+                "region": "Kentriki Makedonia",
+                "rate": "11.7%"
+            },
+            {
+                "region": "Anatoliki Makedonia, Thraki",
+                "rate": "10.6%"
+            },
+            {
+                "region": "Ipeiros",
+                "rate": "9.9%"
+            },
+            {
+                "region": "Dytiki Elláda",
+                "rate": "9.7%"
+            }
+        ],
+        "lowest_latest": [
+            {
+                "region": "Kriti",
+                "rate": "5.1%"
+            },
+            {
+                "region": "Thessalia",
+                "rate": "6.3%"
+            },
+            {
+                "region": "Voreio Aigaio",
+                "rate": "6.4%"
+            },
+            {
+                "region": "Notio Aigaio",
+                "rate": "7.3%"
+            },
+            {
+                "region": "Attiki",
+                "rate": "8.1%"
+            }
+        ],
+        "biggest_improvements": [
+            {
+                "region": "Thessalia",
+                "first_rate": "25.6%",
+                "latest_rate": "6.3%",
+                "change": "-19.3 pp"
+            },
+            {
+                "region": "Attiki",
+                "first_rate": "27.4%",
+                "latest_rate": "8.1%",
+                "change": "-19.3 pp"
+            },
+            {
+                "region": "Dytiki Elláda",
+                "first_rate": "28.7%",
+                "latest_rate": "9.7%",
+                "change": "-19.0 pp"
+            },
+            {
+                "region": "Kriti",
+                "first_rate": "24.0%",
+                "latest_rate": "5.1%",
+                "change": "-18.9 pp"
+            },
+            {
+                "region": "Sterea Elláda",
+                "first_rate": "26.9%",
+                "latest_rate": "8.5%",
+                "change": "-18.4 pp"
+            }
+        ],
+        "persistent_high": [
+            {
+                "region": "Dytiki Makedonia",
+                "average": "22.7%",
+                "max": "31.3%",
+                "min": "12.5%"
+            },
+            {
+                "region": "Dytiki Elláda",
+                "average": "20.2%",
+                "max": "29.8%",
+                "min": "9.7%"
+            },
+            {
+                "region": "Kentriki Makedonia",
+                "average": "19.2%",
+                "max": "28.7%",
+                "min": "11.7%"
+            },
+            {
+                "region": "Ipeiros",
+                "average": "18.1%",
+                "max": "26.8%",
+                "min": "9.9%"
+            },
+            {
+                "region": "Thessalia",
+                "average": "17.9%",
+                "max": "27.1%",
+                "min": "6.3%"
+            }
+        ]
+    }
+}

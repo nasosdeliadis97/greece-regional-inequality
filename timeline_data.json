@@ -1,0 +1,122 @@
+[
+    {
+        "year": 2014,
+        "highest_region": "Kentriki Makedonia",
+        "highest_rate": 28.7,
+        "lowest_region": "Notio Aigaio",
+        "lowest_rate": 20.1,
+        "average_rate": 25.18,
+        "regional_gap": 8.6,
+        "interpretation": "A narrower regional gap, although differences between regions remain visible."
+    },
+    {
+        "year": 2015,
+        "highest_region": "Dytiki Makedonia",
+        "highest_rate": 30.8,
+        "lowest_region": "Notio Aigaio",
+        "lowest_rate": 14.9,
+        "average_rate": 23.85,
+        "regional_gap": 15.9,
+        "interpretation": "A very wide regional gap, showing strong territorial inequality in unemployment."
+    },
+    {
+        "year": 2016,
+        "highest_region": "Dytiki Makedonia",
+        "highest_rate": 31.3,
+        "lowest_region": "Ionia Nisia",
+        "lowest_rate": 16.0,
+        "average_rate": 23.07,
+        "regional_gap": 15.3,
+        "interpretation": "A very wide regional gap, showing strong territorial inequality in unemployment."
+    },
+    {
+        "year": 2017,
+        "highest_region": "Dytiki Makedonia",
+        "highest_rate": 29.1,
+        "lowest_region": "Notio Aigaio",
+        "lowest_rate": 16.0,
+        "average_rate": 21.42,
+        "regional_gap": 13.1,
+        "interpretation": "A clear regional gap, suggesting uneven labor market conditions across the country."
+    },
+    {
+        "year": 2018,
+        "highest_region": "Dytiki Makedonia",
+        "highest_rate": 27.0,
+        "lowest_region": "Kriti",
+        "lowest_rate": 13.4,
+        "average_rate": 19.08,
+        "regional_gap": 13.6,
+        "interpretation": "A clear regional gap, suggesting uneven labor market conditions across the country."
+    },
+    {
+        "year": 2019,
+        "highest_region": "Dytiki Makedonia",
+        "highest_rate": 24.6,
+        "lowest_region": "Kriti",
+        "lowest_rate": 11.7,
+        "average_rate": 17.02,
+        "regional_gap": 12.9,
+        "interpretation": "A clear regional gap, suggesting uneven labor market conditions across the country."
+    },
+    {
+        "year": 2020,
+        "highest_region": "Dytiki Elláda",
+        "highest_rate": 21.6,
+        "lowest_region": "Peloponnisos",
+        "lowest_rate": 11.4,
+        "average_rate": 17.15,
+        "regional_gap": 10.2,
+        "interpretation": "A clear regional gap, suggesting uneven labor market conditions across the country."
+    },
+    {
+        "year": 2021,
+        "highest_region": "Dytiki Makedonia",
+        "highest_rate": 19.8,
+        "lowest_region": "Attiki",
+        "lowest_rate": 11.9,
+        "average_rate": 15.98,
+        "regional_gap": 7.9,
+        "interpretation": "A narrower regional gap, although differences between regions remain visible."
+    },
+    {
+        "year": 2022,
+        "highest_region": "Dytiki Makedonia",
+        "highest_rate": 17.7,
+        "lowest_region": "Attiki",
+        "lowest_rate": 10.0,
+        "average_rate": 13.31,
+        "regional_gap": 7.7,
+        "interpretation": "A narrower regional gap, although differences between regions remain visible."
+    },
+    {
+        "year": 2023,
+        "highest_region": "Dytiki Makedonia",
+        "highest_rate": 16.7,
+        "lowest_region": "Notio Aigaio",
+        "lowest_rate": 7.1,
+        "average_rate": 11.61,
+        "regional_gap": 9.6,
+        "interpretation": "A narrower regional gap, although differences between regions remain visible."
+    },
+    {
+        "year": 2024,
+        "highest_region": "Ionia Nisia",
+        "highest_rate": 16.2,
+        "lowest_region": "Voreio Aigaio",
+        "lowest_rate": 7.1,
+        "average_rate": 10.37,
+        "regional_gap": 9.1,
+        "interpretation": "A narrower regional gap, although differences between regions remain visible."
+    },
+    {
+        "year": 2025,
+        "highest_region": "Dytiki Makedonia",
+        "highest_rate": 15.3,
+        "lowest_region": "Kriti",
+        "lowest_rate": 5.1,
+        "average_rate": 8.94,
+        "regional_gap": 10.2,
+        "interpretation": "A clear regional gap, suggesting uneven labor market conditions across the country."
+    }
+]

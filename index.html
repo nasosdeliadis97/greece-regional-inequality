@@ -1,0 +1,588 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+  <title>Greece Regional Inequality Observatory</title>
+
+  <meta
+    name="description"
+    content="A data story exploring regional unemployment inequality across Greek NUTS 2 regions using Eurostat data."
+  />
+
+  <link rel="stylesheet" href="style.css" />
+</head>
+
+<body>
+  <div class="scroll-progress" id="scroll-progress"></div>
+  <div class="page-blur page-blur-one"></div>
+  <div class="page-blur page-blur-two"></div>
+
+  <header class="site-header">
+    <nav class="nav-container">
+      <a href="#" class="brand">
+        <span class="brand-mark">GR</span>
+        <span>Regional Inequality</span>
+      </a>
+
+      <div class="nav-links">
+        <a href="#brief">Brief</a>
+        <a href="#insights">Insights</a>
+        <a href="#charts">Charts</a>
+        <a href="#region-lens">Region Lens</a>
+        <a href="#timeline">Timeline</a>
+        <a href="#rankings">Rankings</a>
+        <a href="#policy">Policy</a>
+        <a href="#data">Data</a>
+      </div>
+    </nav>
+  </header>
+
+  <main>
+    <!-- HERO -->
+    <section class="hero section">
+      <div class="hero-content reveal">
+        <p class="eyebrow">Eurostat Regional Data · Greece · 2014–2025</p>
+
+        <h1>
+          Regional inequality in Greece, seen through unemployment data.
+        </h1>
+
+        <p class="hero-subtitle">
+          An interactive public-data microsite examining unemployment differences
+          across Greek regions and how the regional gap changed over time.
+        </p>
+
+        <div class="hero-actions">
+          <a href="#brief" class="button primary-button">Read the brief</a>
+          <a href="#charts" class="button secondary-button">Explore charts</a>
+        </div>
+      </div>
+
+      <div class="hero-card reveal">
+        <p class="card-label">Main question</p>
+        <h2>How uneven is the Greek labor market across regions?</h2>
+        <p>
+          <p class="hero-card-note">
+            * Based on Eurostat regional unemployment data across Greece’s 13 NUTS 2 regions.
+          </p>
+        </p>
+      </div>
+    </section>
+
+    <!-- EXECUTIVE BRIEF -->
+    <section id="brief" class="section official-brief-section">
+      <div class="section-heading reveal">
+        <p class="eyebrow">Executive Brief</p>
+        <h2>A regional view of unemployment inequality</h2>
+        <p>
+          This section summarizes the project as a public-data brief, using
+          automatically generated statistics from the cleaned Eurostat dataset.
+        </p>
+      </div>
+
+      <div class="brief-panel reveal">
+        <div class="brief-copy">
+          <p class="card-label">Official summary</p>
+          <h3>National averages are not enough.</h3>
+
+          <p id="official-summary-main">Loading official summary...</p>
+          <p id="official-summary-gap">Loading regional gap summary...</p>
+          <p id="official-summary-change">Loading change summary...</p>
+        </div>
+
+        <div class="brief-metrics">
+          <article class="brief-metric">
+            <span>Coverage</span>
+            <strong id="official-coverage">--</strong>
+            <p>Years of annual regional unemployment data.</p>
+          </article>
+
+          <article class="brief-metric">
+            <span>Regions</span>
+            <strong id="official-regions">--</strong>
+            <p>Greek NUTS 2 regions included in the analysis.</p>
+          </article>
+
+          <article class="brief-metric">
+            <span>Latest gap</span>
+            <strong id="official-latest-gap">--</strong>
+            <p>Highest minus lowest regional unemployment rate.</p>
+          </article>
+
+          <article class="brief-metric">
+            <span>Widest gap</span>
+            <strong id="official-widest-gap">--</strong>
+            <p>Largest regional gap observed in the period.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- INSIGHTS -->
+    <section id="insights" class="section insights-section">
+      <div class="section-heading reveal">
+        <p class="eyebrow">Key Findings</p>
+        <h2>What the latest regional data highlights</h2>
+        <p>
+          The cards below are generated from the cleaned Eurostat dataset.
+        </p>
+      </div>
+
+      <div class="insight-grid">
+        <article class="insight-card reveal">
+          <p class="card-label">Highest latest rate</p>
+          <h3 id="kpi-high-region-value">--</h3>
+          <p id="kpi-high-region-text">
+            Region with the highest unemployment in the latest year.
+          </p>
+        </article>
+
+        <article class="insight-card reveal">
+          <p class="card-label">Lowest latest rate</p>
+          <h3 id="kpi-low-region-value">--</h3>
+          <p id="kpi-low-region-text">
+            Region with the lowest unemployment in the latest year.
+          </p>
+        </article>
+
+        <article class="insight-card reveal">
+          <p class="card-label">Regional gap</p>
+          <h3 id="kpi-gap-value">--</h3>
+          <p id="kpi-gap-text">
+            Difference between the highest and lowest regional unemployment rate.
+          </p>
+        </article>
+
+        <article class="insight-card reveal">
+          <p class="card-label">Biggest improvement</p>
+          <h3 id="kpi-improvement-value">--</h3>
+          <p id="kpi-improvement-text">
+            Region with the largest unemployment decrease across the period.
+          </p>
+        </article>
+      </div>
+    </section>
+
+    <!-- CHARTS -->
+    <section id="charts" class="section chart-section">
+      <div class="section-heading reveal">
+        <p class="eyebrow">Visual Analysis</p>
+        <h2>Explore the regional unemployment story</h2>
+        <p>
+          Switch between rankings, trends, gaps, heatmaps and long-term change.
+        </p>
+      </div>
+
+      <div class="chart-dashboard reveal">
+        <div class="chart-tabs" role="tablist" aria-label="Chart selector">
+          <button
+            class="chart-tab active"
+            data-chart="charts/r_latest_regional_unemployment_ranking.png"
+            data-title="Latest Regional Unemployment Ranking"
+            data-description="A ranked view of unemployment rates across Greek regions in the latest available year."
+          >
+            Ranking
+          </button>
+
+          <button
+            class="chart-tab"
+            data-chart="charts/r_regional_unemployment_trends.png"
+            data-title="Regional Unemployment Trends"
+            data-description="Small-multiple trend lines showing how unemployment evolved in each Greek region."
+          >
+            Trends
+          </button>
+
+          <button
+            class="chart-tab"
+            data-chart="charts/r_regional_unemployment_gap.png"
+            data-title="Regional Unemployment Gap"
+            data-description="The yearly difference between the highest and lowest regional unemployment rate."
+          >
+            Gap
+          </button>
+
+          <button
+            class="chart-tab"
+            data-chart="charts/r_regional_unemployment_heatmap.png"
+            data-title="Regional Unemployment Heatmap"
+            data-description="A region-by-year heatmap showing where unemployment pressure was strongest."
+          >
+            Heatmap
+          </button>
+
+          <button
+            class="chart-tab"
+            data-chart="charts/r_regional_unemployment_change.png"
+            data-title="Change Across the Period"
+            data-description="Percentage-point change in unemployment from the first year to the latest year."
+          >
+            Change
+          </button>
+        </div>
+
+        <div class="chart-content">
+          <div class="chart-copy">
+            <p class="card-label">Selected chart</p>
+            <h3 id="chart-title">Latest Regional Unemployment Ranking</h3>
+            <p id="chart-description">
+              A ranked view of unemployment rates across Greek regions in the latest available year.
+            </p>
+
+            <div class="analyst-note" id="analyst-note">
+              <span>Analyst note</span>
+              <p>
+                Rankings make regional disparities visible quickly, especially
+                when national averages hide territorial differences.
+              </p>
+            </div>
+          </div>
+
+          <div class="chart-frame" id="chart-modal-trigger">
+            <img
+              id="main-chart"
+              src="charts/r_latest_regional_unemployment_ranking.png"
+              alt="Latest regional unemployment ranking"
+            />
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- REGION LENS -->
+    <section id="region-lens" class="section lens-section">
+      <div class="section-heading reveal">
+        <p class="eyebrow">Region Lens</p>
+        <h2>Explore one region at a time</h2>
+        <p>
+          Select a Greek region and see its unemployment profile, latest ranking,
+          long-term change and mini trend.
+        </p>
+      </div>
+
+      <div class="lens-panel reveal">
+        <div class="lens-control">
+          <label for="region-select">Choose a region</label>
+          <select id="region-select" class="region-select">
+            <option value="">Loading regions...</option>
+          </select>
+        </div>
+
+        <div class="lens-content">
+          <div class="lens-copy">
+            <p class="card-label">Selected region</p>
+            <h3 id="lens-region-name">--</h3>
+            <p id="lens-summary">
+              Select a region to see its unemployment profile.
+            </p>
+
+            <div class="lens-metric-grid">
+              <article class="lens-metric">
+                <span>Latest rate</span>
+                <strong id="lens-latest-rate">--</strong>
+              </article>
+
+              <article class="lens-metric">
+                <span>Change</span>
+                <strong id="lens-change">--</strong>
+              </article>
+
+              <article class="lens-metric">
+                <span>Average</span>
+                <strong id="lens-average">--</strong>
+              </article>
+
+              <article class="lens-metric">
+                <span>Latest rank</span>
+                <strong id="lens-rank">--</strong>
+              </article>
+            </div>
+          </div>
+
+          <div class="sparkline-card">
+            <div class="sparkline-header">
+              <div>
+                <p class="card-label">Mini trend</p>
+                <h3>Unemployment trajectory</h3>
+              </div>
+              <p id="sparkline-range">--</p>
+            </div>
+
+            <svg
+              id="region-sparkline"
+              class="region-sparkline"
+              viewBox="0 0 520 220"
+              role="img"
+              aria-label="Regional unemployment trend"
+            >
+              <path id="sparkline-area"></path>
+              <polyline id="sparkline-line"></polyline>
+              <g id="sparkline-points"></g>
+            </svg>
+
+            <div class="sparkline-meta">
+              <span id="sparkline-start">--</span>
+              <span id="sparkline-end">--</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- INEQUALITY TIMELINE -->
+    <section id="timeline" class="section timeline-section">
+      <div class="section-heading reveal">
+        <p class="eyebrow">Inequality Timeline</p>
+        <h2>How the regional gap changed year by year</h2>
+        <p>
+          Move through the available years and compare the highest and lowest
+          regional unemployment rates in Greece.
+        </p>
+      </div>
+
+      <div class="timeline-panel reveal">
+        <div class="timeline-top">
+          <div>
+            <p class="card-label">Selected year</p>
+            <h3 id="timeline-year">--</h3>
+          </div>
+
+          <div class="timeline-control">
+            <label for="year-slider">Year</label>
+            <input type="range" id="year-slider" min="0" max="0" value="0" />
+          </div>
+        </div>
+
+        <div class="timeline-grid">
+          <article class="timeline-card high-card">
+            <p class="card-label">Highest unemployment</p>
+            <h3 id="timeline-high-rate">--</h3>
+            <p id="timeline-high-region">--</p>
+          </article>
+
+          <article class="timeline-card low-card">
+            <p class="card-label">Lowest unemployment</p>
+            <h3 id="timeline-low-rate">--</h3>
+            <p id="timeline-low-region">--</p>
+          </article>
+
+          <article class="timeline-card">
+            <p class="card-label">Regional gap</p>
+            <h3 id="timeline-gap">--</h3>
+            <p>Difference between highest and lowest regional unemployment.</p>
+          </article>
+
+          <article class="timeline-card">
+            <p class="card-label">Average rate</p>
+            <h3 id="timeline-average">--</h3>
+            <p>Average unemployment rate across Greek NUTS 2 regions.</p>
+          </article>
+        </div>
+
+        <div class="timeline-interpretation">
+          <span>Interpretation</span>
+          <p id="timeline-interpretation">
+            Move the slider to explore regional inequality over time.
+          </p>
+        </div>
+
+        <div class="nuts-note">
+          <strong>What does NUTS 2 mean?</strong>
+          NUTS 2 is the European Union’s standard regional classification used
+          for comparable regional statistics. In Greece, it corresponds to the
+          country’s 13 regions.
+        </div>
+      </div>
+    </section>
+
+    <!-- REGIONAL RANKINGS -->
+    <section id="rankings" class="section rankings-section">
+      <div class="section-heading reveal">
+        <p class="eyebrow">Regional Rankings</p>
+        <h2>Where unemployment pressure is highest and lowest</h2>
+        <p>
+          The tables below provide a report-style view of the regional
+          distribution of unemployment.
+        </p>
+      </div>
+
+      <div class="ranking-grid">
+        <article class="ranking-card reveal">
+          <div class="ranking-card-header">
+            <p class="card-label">Latest year</p>
+            <h3>Highest unemployment regions</h3>
+          </div>
+          <div id="official-high-ranking-table" class="official-table">
+            Loading...
+          </div>
+        </article>
+
+        <article class="ranking-card reveal">
+          <div class="ranking-card-header">
+            <p class="card-label">Latest year</p>
+            <h3>Lowest unemployment regions</h3>
+          </div>
+          <div id="official-low-ranking-table" class="official-table">
+            Loading...
+          </div>
+        </article>
+
+        <article class="ranking-card reveal">
+          <div class="ranking-card-header">
+            <p class="card-label">Long-term change</p>
+            <h3>Largest unemployment decreases</h3>
+          </div>
+          <div id="official-improvement-table" class="official-table">
+            Loading...
+          </div>
+        </article>
+
+        <article class="ranking-card reveal">
+          <div class="ranking-card-header">
+            <p class="card-label">Full-period average</p>
+            <h3>Most persistent unemployment pressure</h3>
+          </div>
+          <div id="official-persistent-table" class="official-table">
+            Loading...
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <!-- POLICY -->
+    <section id="policy" class="section policy-section">
+      <div class="section-heading reveal">
+        <p class="eyebrow">Policy Interpretation</p>
+        <h2>What the regional gap means for public policy</h2>
+        <p>
+          Regional unemployment differences are not just descriptive statistics.
+          They point to uneven access to opportunity and different local policy needs.
+        </p>
+      </div>
+
+      <div class="policy-grid">
+        <article class="policy-card reveal">
+          <span>01</span>
+          <h3>Place-sensitive policy</h3>
+          <p>
+            Regions with persistently high unemployment may need targeted labor
+            market interventions rather than one-size-fits-all measures.
+          </p>
+        </article>
+
+        <article class="policy-card reveal">
+          <span>02</span>
+          <h3>Recovery can be uneven</h3>
+          <p>
+            Falling unemployment at national level does not mean that all regions
+            recover at the same speed or from the same starting point.
+          </p>
+        </article>
+
+        <article class="policy-card reveal">
+          <span>03</span>
+          <h3>Regional resilience matters</h3>
+          <p>
+            Tracking the gap over time helps identify where vulnerability is more
+            persistent and where improvement is faster.
+          </p>
+        </article>
+
+        <article class="policy-card reveal">
+          <span>04</span>
+          <h3>Data improves accountability</h3>
+          <p>
+            Public regional indicators help monitor whether territorial
+            disparities are narrowing, widening or remaining stable.
+          </p>
+        </article>
+      </div>
+    </section>
+
+    <!-- DATA GOVERNANCE -->
+    <section id="data" class="section data-section">
+      <div class="section-heading reveal">
+        <p class="eyebrow">Data Governance</p>
+        <h2>Source, definitions and limitations</h2>
+        <p>
+          A serious data product should explain not only what it shows, but also
+          how the data was produced and what its limits are.
+        </p>
+      </div>
+
+      <div class="governance-grid">
+        <article class="governance-card reveal">
+          <h3>Data source</h3>
+          <p>
+            The analysis uses Eurostat regional statistics dataset
+            <strong>tgs00010</strong>, focused on unemployment rates by NUTS 2 region.
+          </p>
+        </article>
+
+        <article class="governance-card reveal">
+          <h3>Geographic level</h3>
+          <p>
+            The project keeps Greek NUTS 2 regions only, allowing comparison
+            across regional labor markets.
+          </p>
+        </article>
+
+        <article class="governance-card reveal">
+          <h3>Main measure</h3>
+          <p>
+            The key indicator is the unemployment rate, expressed as a percentage.
+            Regional gaps are measured in percentage points.
+          </p>
+        </article>
+
+        <article class="governance-card reveal">
+          <h3>Limitations</h3>
+          <p>
+            The project focuses only on unemployment and should be read alongside
+            indicators such as income, education, sectoral structure and demographics.
+          </p>
+        </article>
+      </div>
+
+      <div class="download-center reveal">
+        <div>
+          <p class="card-label">Download Center</p>
+          <h3>Project files and outputs</h3>
+          <p>
+            Access the cleaned dataset and generated summaries used in this microsite.
+          </p>
+        </div>
+
+        <div class="download-links">
+          <a href="greece_regional_unemployment.csv" download>Clean CSV</a>
+          <a href="regional_summary.csv" download>Regional summary</a>
+          <a href="yearly_regional_gap.csv" download>Yearly gap data</a>
+          <a href="regional_unemployment_change.csv" download>Change data</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- MODAL -->
+  <div class="modal" id="chart-modal" aria-hidden="true">
+    <div class="modal-backdrop"></div>
+    <div class="modal-content">
+      <button class="modal-close" id="modal-close" aria-label="Close chart">
+        ×
+      </button>
+      <img id="modal-chart" src="" alt="" />
+    </div>
+  </div>
+
+  <footer class="site-footer">
+    <p>
+      Greece Regional Inequality Observatory · Eurostat regional unemployment data ·
+      Built by Athanasios Deliadis
+    </p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>

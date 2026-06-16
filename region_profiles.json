@@ -1,0 +1,834 @@
+[
+    {
+        "geo_code": "EL51",
+        "geo_label": "Anatoliki Makedonia, Thraki",
+        "first_year": 2014,
+        "latest_year": 2025,
+        "first_rate": 24.3,
+        "latest_rate": 10.6,
+        "change_pp": -13.7,
+        "average_rate": 17.24,
+        "max_rate": 24.3,
+        "min_rate": 10.6,
+        "rank_latest": 3,
+        "latest_total_regions": 13,
+        "trend": [
+            {
+                "year": 2014,
+                "rate": 24.3
+            },
+            {
+                "year": 2015,
+                "rate": 23.4
+            },
+            {
+                "year": 2016,
+                "rate": 22.8
+            },
+            {
+                "year": 2017,
+                "rate": 19.5
+            },
+            {
+                "year": 2018,
+                "rate": 16.0
+            },
+            {
+                "year": 2019,
+                "rate": 16.2
+            },
+            {
+                "year": 2020,
+                "rate": 17.2
+            },
+            {
+                "year": 2021,
+                "rate": 18.5
+            },
+            {
+                "year": 2022,
+                "rate": 14.7
+            },
+            {
+                "year": 2023,
+                "rate": 12.1
+            },
+            {
+                "year": 2024,
+                "rate": 11.6
+            },
+            {
+                "year": 2025,
+                "rate": 10.6
+            }
+        ]
+    },
+    {
+        "geo_code": "EL30",
+        "geo_label": "Attiki",
+        "first_year": 2014,
+        "latest_year": 2025,
+        "first_rate": 27.4,
+        "latest_rate": 8.1,
+        "change_pp": -19.3,
+        "average_rate": 16.38,
+        "max_rate": 27.4,
+        "min_rate": 8.1,
+        "rank_latest": 9,
+        "latest_total_regions": 13,
+        "trend": [
+            {
+                "year": 2014,
+                "rate": 27.4
+            },
+            {
+                "year": 2015,
+                "rate": 25.2
+            },
+            {
+                "year": 2016,
+                "rate": 23.0
+            },
+            {
+                "year": 2017,
+                "rate": 21.6
+            },
+            {
+                "year": 2018,
+                "rate": 19.9
+            },
+            {
+                "year": 2019,
+                "rate": 16.9
+            },
+            {
+                "year": 2020,
+                "rate": 14.1
+            },
+            {
+                "year": 2021,
+                "rate": 11.9
+            },
+            {
+                "year": 2022,
+                "rate": 10.0
+            },
+            {
+                "year": 2023,
+                "rate": 9.4
+            },
+            {
+                "year": 2024,
+                "rate": 9.1
+            },
+            {
+                "year": 2025,
+                "rate": 8.1
+            }
+        ]
+    },
+    {
+        "geo_code": "EL63",
+        "geo_label": "Dytiki Elláda",
+        "first_year": 2014,
+        "latest_year": 2025,
+        "first_rate": 28.7,
+        "latest_rate": 9.7,
+        "change_pp": -19.0,
+        "average_rate": 20.23,
+        "max_rate": 29.8,
+        "min_rate": 9.7,
+        "rank_latest": 5,
+        "latest_total_regions": 13,
+        "trend": [
+            {
+                "year": 2014,
+                "rate": 28.7
+            },
+            {
+                "year": 2015,
+                "rate": 28.5
+            },
+            {
+                "year": 2016,
+                "rate": 29.8
+            },
+            {
+                "year": 2017,
+                "rate": 26.3
+            },
+            {
+                "year": 2018,
+                "rate": 24.1
+            },
+            {
+                "year": 2019,
+                "rate": 24.1
+            },
+            {
+                "year": 2020,
+                "rate": 21.6
+            },
+            {
+                "year": 2021,
+                "rate": 17.5
+            },
+            {
+                "year": 2022,
+                "rate": 12.6
+            },
+            {
+                "year": 2023,
+                "rate": 9.8
+            },
+            {
+                "year": 2024,
+                "rate": 10.1
+            },
+            {
+                "year": 2025,
+                "rate": 9.7
+            }
+        ]
+    },
+    {
+        "geo_code": "EL53",
+        "geo_label": "Dytiki Makedonia",
+        "first_year": 2014,
+        "latest_year": 2025,
+        "first_rate": 27.6,
+        "latest_rate": 15.3,
+        "change_pp": -12.3,
+        "average_rate": 22.67,
+        "max_rate": 31.3,
+        "min_rate": 12.5,
+        "rank_latest": 1,
+        "latest_total_regions": 13,
+        "trend": [
+            {
+                "year": 2014,
+                "rate": 27.6
+            },
+            {
+                "year": 2015,
+                "rate": 30.8
+            },
+            {
+                "year": 2016,
+                "rate": 31.3
+            },
+            {
+                "year": 2017,
+                "rate": 29.1
+            },
+            {
+                "year": 2018,
+                "rate": 27.0
+            },
+            {
+                "year": 2019,
+                "rate": 24.6
+            },
+            {
+                "year": 2020,
+                "rate": 19.7
+            },
+            {
+                "year": 2021,
+                "rate": 19.8
+            },
+            {
+                "year": 2022,
+                "rate": 17.7
+            },
+            {
+                "year": 2023,
+                "rate": 16.7
+            },
+            {
+                "year": 2024,
+                "rate": 12.5
+            },
+            {
+                "year": 2025,
+                "rate": 15.3
+            }
+        ]
+    },
+    {
+        "geo_code": "EL62",
+        "geo_label": "Ionia Nisia",
+        "first_year": 2014,
+        "latest_year": 2025,
+        "first_rate": 21.4,
+        "latest_rate": 9.0,
+        "change_pp": -12.4,
+        "average_rate": 15.54,
+        "max_rate": 21.4,
+        "min_rate": 9.0,
+        "rank_latest": 6,
+        "latest_total_regions": 13,
+        "trend": [
+            {
+                "year": 2014,
+                "rate": 21.4
+            },
+            {
+                "year": 2015,
+                "rate": 19.0
+            },
+            {
+                "year": 2016,
+                "rate": 16.0
+            },
+            {
+                "year": 2017,
+                "rate": 19.7
+            },
+            {
+                "year": 2018,
+                "rate": 16.0
+            },
+            {
+                "year": 2019,
+                "rate": 12.4
+            },
+            {
+                "year": 2020,
+                "rate": 16.0
+            },
+            {
+                "year": 2021,
+                "rate": 13.2
+            },
+            {
+                "year": 2022,
+                "rate": 12.9
+            },
+            {
+                "year": 2023,
+                "rate": 14.7
+            },
+            {
+                "year": 2024,
+                "rate": 16.2
+            },
+            {
+                "year": 2025,
+                "rate": 9.0
+            }
+        ]
+    },
+    {
+        "geo_code": "EL54",
+        "geo_label": "Ipeiros",
+        "first_year": 2014,
+        "latest_year": 2025,
+        "first_rate": 26.8,
+        "latest_rate": 9.9,
+        "change_pp": -16.9,
+        "average_rate": 18.15,
+        "max_rate": 26.8,
+        "min_rate": 9.9,
+        "rank_latest": 4,
+        "latest_total_regions": 13,
+        "trend": [
+            {
+                "year": 2014,
+                "rate": 26.8
+            },
+            {
+                "year": 2015,
+                "rate": 24.6
+            },
+            {
+                "year": 2016,
+                "rate": 24.4
+            },
+            {
+                "year": 2017,
+                "rate": 24.8
+            },
+            {
+                "year": 2018,
+                "rate": 20.1
+            },
+            {
+                "year": 2019,
+                "rate": 16.4
+            },
+            {
+                "year": 2020,
+                "rate": 17.9
+            },
+            {
+                "year": 2021,
+                "rate": 15.1
+            },
+            {
+                "year": 2022,
+                "rate": 13.3
+            },
+            {
+                "year": 2023,
+                "rate": 13.8
+            },
+            {
+                "year": 2024,
+                "rate": 10.7
+            },
+            {
+                "year": 2025,
+                "rate": 9.9
+            }
+        ]
+    },
+    {
+        "geo_code": "EL52",
+        "geo_label": "Kentriki Makedonia",
+        "first_year": 2014,
+        "latest_year": 2025,
+        "first_rate": 28.7,
+        "latest_rate": 11.7,
+        "change_pp": -17.0,
+        "average_rate": 19.18,
+        "max_rate": 28.7,
+        "min_rate": 11.7,
+        "rank_latest": 2,
+        "latest_total_regions": 13,
+        "trend": [
+            {
+                "year": 2014,
+                "rate": 28.7
+            },
+            {
+                "year": 2015,
+                "rate": 26.0
+            },
+            {
+                "year": 2016,
+                "rate": 24.5
+            },
+            {
+                "year": 2017,
+                "rate": 22.9
+            },
+            {
+                "year": 2018,
+                "rate": 20.7
+            },
+            {
+                "year": 2019,
+                "rate": 19.6
+            },
+            {
+                "year": 2020,
+                "rate": 18.4
+            },
+            {
+                "year": 2021,
+                "rate": 16.1
+            },
+            {
+                "year": 2022,
+                "rate": 14.7
+            },
+            {
+                "year": 2023,
+                "rate": 14.1
+            },
+            {
+                "year": 2024,
+                "rate": 12.8
+            },
+            {
+                "year": 2025,
+                "rate": 11.7
+            }
+        ]
+    },
+    {
+        "geo_code": "EL43",
+        "geo_label": "Kriti",
+        "first_year": 2014,
+        "latest_year": 2025,
+        "first_rate": 24.0,
+        "latest_rate": 5.1,
+        "change_pp": -18.9,
+        "average_rate": 15.33,
+        "max_rate": 24.3,
+        "min_rate": 5.1,
+        "rank_latest": 13,
+        "latest_total_regions": 13,
+        "trend": [
+            {
+                "year": 2014,
+                "rate": 24.0
+            },
+            {
+                "year": 2015,
+                "rate": 24.3
+            },
+            {
+                "year": 2016,
+                "rate": 22.6
+            },
+            {
+                "year": 2017,
+                "rate": 17.7
+            },
+            {
+                "year": 2018,
+                "rate": 13.4
+            },
+            {
+                "year": 2019,
+                "rate": 11.7
+            },
+            {
+                "year": 2020,
+                "rate": 17.3
+            },
+            {
+                "year": 2021,
+                "rate": 16.3
+            },
+            {
+                "year": 2022,
+                "rate": 12.1
+            },
+            {
+                "year": 2023,
+                "rate": 10.8
+            },
+            {
+                "year": 2024,
+                "rate": 8.6
+            },
+            {
+                "year": 2025,
+                "rate": 5.1
+            }
+        ]
+    },
+    {
+        "geo_code": "EL42",
+        "geo_label": "Notio Aigaio",
+        "first_year": 2014,
+        "latest_year": 2025,
+        "first_rate": 20.1,
+        "latest_rate": 7.3,
+        "change_pp": -12.8,
+        "average_rate": 14.13,
+        "max_rate": 20.1,
+        "min_rate": 7.1,
+        "rank_latest": 10,
+        "latest_total_regions": 13,
+        "trend": [
+            {
+                "year": 2014,
+                "rate": 20.1
+            },
+            {
+                "year": 2015,
+                "rate": 14.9
+            },
+            {
+                "year": 2016,
+                "rate": 17.5
+            },
+            {
+                "year": 2017,
+                "rate": 16.0
+            },
+            {
+                "year": 2018,
+                "rate": 16.9
+            },
+            {
+                "year": 2019,
+                "rate": 13.7
+            },
+            {
+                "year": 2020,
+                "rate": 16.7
+            },
+            {
+                "year": 2021,
+                "rate": 18.8
+            },
+            {
+                "year": 2022,
+                "rate": 10.7
+            },
+            {
+                "year": 2023,
+                "rate": 7.1
+            },
+            {
+                "year": 2024,
+                "rate": 9.9
+            },
+            {
+                "year": 2025,
+                "rate": 7.3
+            }
+        ]
+    },
+    {
+        "geo_code": "EL65",
+        "geo_label": "Peloponnisos",
+        "first_year": 2014,
+        "latest_year": 2025,
+        "first_rate": 23.4,
+        "latest_rate": 8.3,
+        "change_pp": -15.1,
+        "average_rate": 14.19,
+        "max_rate": 23.4,
+        "min_rate": 7.6,
+        "rank_latest": 8,
+        "latest_total_regions": 13,
+        "trend": [
+            {
+                "year": 2014,
+                "rate": 23.4
+            },
+            {
+                "year": 2015,
+                "rate": 22.3
+            },
+            {
+                "year": 2016,
+                "rate": 19.2
+            },
+            {
+                "year": 2017,
+                "rate": 16.8
+            },
+            {
+                "year": 2018,
+                "rate": 14.4
+            },
+            {
+                "year": 2019,
+                "rate": 12.0
+            },
+            {
+                "year": 2020,
+                "rate": 11.4
+            },
+            {
+                "year": 2021,
+                "rate": 12.7
+            },
+            {
+                "year": 2022,
+                "rate": 12.6
+            },
+            {
+                "year": 2023,
+                "rate": 9.6
+            },
+            {
+                "year": 2024,
+                "rate": 7.6
+            },
+            {
+                "year": 2025,
+                "rate": 8.3
+            }
+        ]
+    },
+    {
+        "geo_code": "EL64",
+        "geo_label": "Sterea Elláda",
+        "first_year": 2014,
+        "latest_year": 2025,
+        "first_rate": 26.9,
+        "latest_rate": 8.5,
+        "change_pp": -18.4,
+        "average_rate": 17.68,
+        "max_rate": 26.9,
+        "min_rate": 8.5,
+        "rank_latest": 7,
+        "latest_total_regions": 13,
+        "trend": [
+            {
+                "year": 2014,
+                "rate": 26.9
+            },
+            {
+                "year": 2015,
+                "rate": 26.0
+            },
+            {
+                "year": 2016,
+                "rate": 25.0
+            },
+            {
+                "year": 2017,
+                "rate": 20.9
+            },
+            {
+                "year": 2018,
+                "rate": 18.9
+            },
+            {
+                "year": 2019,
+                "rate": 17.2
+            },
+            {
+                "year": 2020,
+                "rate": 19.3
+            },
+            {
+                "year": 2021,
+                "rate": 17.2
+            },
+            {
+                "year": 2022,
+                "rate": 13.8
+            },
+            {
+                "year": 2023,
+                "rate": 9.9
+            },
+            {
+                "year": 2024,
+                "rate": 8.6
+            },
+            {
+                "year": 2025,
+                "rate": 8.5
+            }
+        ]
+    },
+    {
+        "geo_code": "EL61",
+        "geo_label": "Thessalia",
+        "first_year": 2014,
+        "latest_year": 2025,
+        "first_rate": 25.6,
+        "latest_rate": 6.3,
+        "change_pp": -19.3,
+        "average_rate": 17.93,
+        "max_rate": 27.1,
+        "min_rate": 6.3,
+        "rank_latest": 12,
+        "latest_total_regions": 13,
+        "trend": [
+            {
+                "year": 2014,
+                "rate": 25.6
+            },
+            {
+                "year": 2015,
+                "rate": 27.1
+            },
+            {
+                "year": 2016,
+                "rate": 25.5
+            },
+            {
+                "year": 2017,
+                "rate": 20.7
+            },
+            {
+                "year": 2018,
+                "rate": 18.4
+            },
+            {
+                "year": 2019,
+                "rate": 18.7
+            },
+            {
+                "year": 2020,
+                "rate": 16.9
+            },
+            {
+                "year": 2021,
+                "rate": 16.7
+            },
+            {
+                "year": 2022,
+                "rate": 16.4
+            },
+            {
+                "year": 2023,
+                "rate": 12.9
+            },
+            {
+                "year": 2024,
+                "rate": 10.0
+            },
+            {
+                "year": 2025,
+                "rate": 6.3
+            }
+        ]
+    },
+    {
+        "geo_code": "EL41",
+        "geo_label": "Voreio Aigaio",
+        "first_year": 2014,
+        "latest_year": 2025,
+        "first_rate": 22.4,
+        "latest_rate": 6.4,
+        "change_pp": -16.0,
+        "average_rate": 15.55,
+        "max_rate": 22.5,
+        "min_rate": 6.4,
+        "rank_latest": 11,
+        "latest_total_regions": 13,
+        "trend": [
+            {
+                "year": 2014,
+                "rate": 22.4
+            },
+            {
+                "year": 2015,
+                "rate": 18.0
+            },
+            {
+                "year": 2016,
+                "rate": 18.3
+            },
+            {
+                "year": 2017,
+                "rate": 22.5
+            },
+            {
+                "year": 2018,
+                "rate": 22.3
+            },
+            {
+                "year": 2019,
+                "rate": 17.7
+            },
+            {
+                "year": 2020,
+                "rate": 16.5
+            },
+            {
+                "year": 2021,
+                "rate": 13.9
+            },
+            {
+                "year": 2022,
+                "rate": 11.5
+            },
+            {
+                "year": 2023,
+                "rate": 10.0
+            },
+            {
+                "year": 2024,
+                "rate": 7.1
+            },
+            {
+                "year": 2025,
+                "rate": 6.4
+            }
+        ]
+    }
+]
